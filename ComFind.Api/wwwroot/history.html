@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search History - ComFind</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo" onclick="window.location.href='index.html'">
+            <span class="logo-mark">C</span>
+            <span>ComFind</span>
+        </div>
+
+        <div class="choice">
+            <span onclick="window.location.href='index.html'">Home</span>
+            <span onclick="window.location.href='about.html'">About</span>
+        </div>
+    </header>
+
+    <!-- SEARCH HISTORY -->
+    <main class="history-section">
+
+        <h1>Search History</h1>
+
+        <p class="history-description">
+            View your previous searches.
+        </p>
+
+        <!-- CLEAR ALL BUTTON -->
+        <div id="historyActions" class="history-actions">
+            <button id="clearAllButton" class="clear-history-btn" style="display: none;">
+                Clear All
+            </button>
+        </div>
+
+        <!-- HISTORY STATUS -->
+        <div id="historyStatus">
+            Loading search history...
+        </div>
+
+        <!-- SKELETON LOADING -->
+        <div id="historySkeleton">
+
+            <div class="skeleton-card">
+                <div class="skeleton-title"></div>
+                <div class="skeleton-line"></div>
+                <div class="skeleton-line short"></div>
+            </div>
+
+            <div class="skeleton-card">
+                <div class="skeleton-title"></div>
+                <div class="skeleton-line"></div>
+                <div class="skeleton-line short"></div>
+            </div>
+
+            <div class="skeleton-card">
+                <div class="skeleton-title"></div>
+                <div class="skeleton-line"></div>
+                <div class="skeleton-line short"></div>
+            </div>
+
+        </div>
+
+        <!-- HISTORY CARDS -->
+        <div id="historyContainer"></div>
+
+    </main>
+
+    <!-- JAVASCRIPT -->
+    <script src="history.js" defer></script>
+
+</body>
+</html>

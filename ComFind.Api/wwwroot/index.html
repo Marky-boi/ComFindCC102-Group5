@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ComFind - Hardware Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo" onclick="window.location.href='index.html'">
+        <span class="logo-mark">C</span>
+        <span>ComFind</span>
+    </div>
+
+    <div class="choice">
+        <span onclick="window.location.href='about.html'">About</span>
+        <span onclick="window.location.href='history.html'">Search History</span>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="search-section">
+
+        <h1>Find Hardware Information</h1>
+
+        <p class="description">
+            Search through our collection of computer hardware and peripheral information.
+        </p>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search for CPU, GPU, RAM, SSD..."
+                autocomplete="off"
+            >
+
+            <button id="searchButton">
+                Search
+            </button>
+
+        </div>
+
+        <p id="status"></p>
+
+        <!-- Search Results Container -->
+        <div id="results">
+
+            <!-- Skeleton Loading -->
+            <div id="skeleton" class="hidden">
+
+                <div class="skeleton-card">
+                    <div class="skeleton-title"></div>
+                    <div class="skeleton-line"></div>
+                    <div class="skeleton-line short"></div>
+                </div>
+
+                <div class="skeleton-card">
+                    <div class="skeleton-title"></div>
+                    <div class="skeleton-line"></div>
+                    <div class="skeleton-line short"></div>
+                </div>
+
+                <div class="skeleton-card">
+                    <div class="skeleton-title"></div>
+                    <div class="skeleton-line"></div>
+                    <div class="skeleton-line short"></div>
+                </div>
+
+            </div>
+
+            <!-- Actual Search Results -->
+            <div id="searchResults"></div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>ComFind &copy; 2026</p>
+</footer>
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
